@@ -1,0 +1,6 @@
+# dev (네임스페이스 todo-20223169-dev) — 차트 기본값(values.yaml)과의 차이만 적는다
+environment: dev
+
+image:
+  repository: asia-northeast3-docker.pkg.dev/ssu-agent-chabee/chajunhyeok-repo/todo-gemini-agent-final
+  tag: "0c4ea265208116ffc822df48ef472e208e6432fb@sha256:320814efeeeefc5ddd6fed0a26dd20106ee3f48c6ff131a86f09fd06bd4c69d5"   # 문제 5-2 AR Digest 고정 (승격 PR 이 이 줄을 바꿈)
