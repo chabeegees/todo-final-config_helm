@@ -41,6 +41,9 @@ spec:
       syncPolicy:
         syncOptions:
           - CreateNamespace=true
+        managedNamespaceMetadata:        # CreateNamespace 로 만드는 네임스페이스에도 student-id 라벨
+          labels:
+            student-id: "20223169"
         retry:
           limit: 2
           backoff:
